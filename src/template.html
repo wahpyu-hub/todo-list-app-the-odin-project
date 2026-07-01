@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TodoList-app</title>
+</head>
+<body>
+    <div id="app">
+        <aside id="sidebar">
+            <h2>Project</h2>
+            <ul id="project-list"></ul>
+            <button id="add-project-btn">+ New Project</button>
+        </aside>
+
+        <main id="main-content">
+            <h2 id="project-title"></h2>
+            <ul id="todo-list"></ul>
+            <button id="add-todo-btn">+ Add Todo</button>
+        </main>
+    </div>
+
+    <div id="modal-overlay" class="hidden">
+        <div id="modal">
+            <h3>Add Todo</h3>
+            <input type="text" id="todo-title" placeholder="Title" />
+            <input type="text" id="todo-description" placeholder="Description" />
+            <input type="date" id="todo-duedate" />
+            <select id="todo-priority">
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+            <textarea id="todo-notes" placeholder="Notes"></textarea>
+            <button id="submit-todo">Add</button>
+            <button id="cancel-todo">Cancel</button>
+        </div>
+    </div>
+
+    <div id="project-modal-overlay" class="hidden">
+        <div id="project-modal">
+            <h3>Add Project</h3>
+            <input type="text" id="project-name" placeholder="Project name" />
+            <button id="submit-project">Add</button>
+            <button id="cancel-project">Cancel</button>
+        </div>
+    </div>
+
+    <div id="todo-detail-overlay" class="hidden">
+        <div id="todo-detail-modal">
+            <h3>Todo Detail</h3>
+            <input type="text" id="detail-title" />
+            <input type="text" id="detail-description" />
+            <input type="date" id="detail-duedate" />
+            <select id="detail-priority">
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+            <textarea id="detail-notes"></textarea>
+            <button id="save-detail">Save</button>
+            <button id="cancel-detail">Cancel</button>
+        </div>
+    </div>
+</body>
+</html>
